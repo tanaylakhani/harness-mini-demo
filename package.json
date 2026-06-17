@@ -1,0 +1,9 @@
+{
+  "name": "harness-mini-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal zero-dependency app for the harness k8s + agent demo.",
+  "scripts": {
+    "dev": "node server.js"
+  }
+}
